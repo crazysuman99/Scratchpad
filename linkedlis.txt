@@ -117,6 +117,45 @@
 <b:loop values='data:links' var='link'>
 <li><a expr:href='data:link.target' role='menuitem'><data:link.name/></a></li>
 </b:loop>
+<script type='text/javascript'>
+//<![CDATA[
+(function () {
+  var menu = document.getElementById('main-menu-nav');
+  if (!menu) return;
+
+  var items = Array.prototype.slice.call(menu.children);
+  var parents = [];
+  menu.innerHTML = '';
+
+  items.forEach(function (item) {
+    var link = item.querySelector('a');
+    if (!link) return;
+
+    var name = link.textContent || '';
+    var match = name.match(/^_+/);
+    var level = match ? match[0].length : 0;
+    link.textContent = name.replace(/^_+/, '');
+
+    if (level === 0 || !parents[level - 1]) {
+      level = 0;
+      menu.appendChild(item);
+    } else {
+      var parent = parents[level - 1];
+      var childMenu = parent.querySelector(':scope > ul.sub-menu');
+      if (!childMenu) {
+        childMenu = document.createElement('ul');
+        childMenu.className = 'sub-menu';
+        parent.appendChild(childMenu);
+      }
+      childMenu.appendChild(item);
+    }
+
+    parents[level] = item;
+    parents.length = level + 1;
+  });
+}());
+//]]>
+</script>
 </ul>
 </b:includable>
   </b:widget>
