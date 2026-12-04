@@ -11,7 +11,7 @@
       <b:widget-setting name='text-4'>_न&#2375;प&#2366;लक&#2379; आर&#2381;थ&#2367;क अवस&#2381;थ&#2366; र च&#2366;ल&#2369; य&#2379;जन&#2366;</b:widget-setting>
       <b:widget-setting name='text-7'>_जनस&#2381;व&#2366;स&#2381;थ&#2381;य, र&#2379;ग, ख&#2366;द&#2381;य र प&#2379;षण</b:widget-setting>
       <b:widget-setting name='text-6'>_व&#2367;ज&#2381;ञ&#2366;न र प&#2381;रव&#2367;ध&#2367;क&#2366; उपलब&#2381;ध&#2367;हर&#2370;</b:widget-setting>
-      <b:widget-setting name='text-50'>Skill Test Competencies</b:widget-setting>
+      <b:widget-setting name='text-50'>Computer Operator Skilltest</b:widget-setting>
       <b:widget-setting name='link-17'>/p/chapterdbms.html</b:widget-setting>
       <b:widget-setting name='link-16'>/p/chapter-spreadsheet.html</b:widget-setting>
       <b:widget-setting name='link-19'>/p/chapterweb.html</b:widget-setting>
